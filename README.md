@@ -1,4 +1,4 @@
-# Tito Silva
+# Welcome to my GitHub Profile
 
 Hello there! 👋  
 My name is **Tito Silva**. I was born in **December 2006**, in **Setúbal, Portugal**.
@@ -7,19 +7,19 @@ Currently, I'm a **Computer Science and Engineering** student at **ISEL - Instit
 
 ## Background
 
-Before studying software engineering, I completed my secondary education at **Escola Secundária Jorge Peixinho (High School Jorge Peixinho)** in the **Sciences and Technologies** track, driven by a strong interest in Mathematics, Physics, and Chemistry. During those final three years, I built my first programming projects, including a simple mod for *Minecraft: Java Edition*, a calculator in Python, and a few other small experiments, which ultimately inspired me to pursue a hands-on engineering degree.
+Before studying software engineering, I completed my 12 years of mandatory education in many schools around my district, which the last and the one I spent more time in was **Escola Secundária Jorge Peixinho (Jorge Peixinho High School)**. For the last 3 years, I took the **Sciences and Technologies** track, driven by a strong interest in Mathematics, Physics, and Chemistry. During those years, I built my first programming projects, like a simple mod for _Minecraft: Java Edition_, a basic calculator in Python, and a few other small experiments, which ultimately inspired me to pursue a hands-on engineering degree.
 
-Outside of software, my hobbies include gaming, photography, and traveling.
+Outside of software development, I also have some hobbies, of which the following are the main ones:
 
----
+- Photography & Photo Editing
+- Gaming
+- Travelling
 
 ## Areas of Interest
 
 - Mobile Application Development
 - Backend Development
 - CI/CD Pipeline Structuring
-
----
 
 ## Technical Skills
 
